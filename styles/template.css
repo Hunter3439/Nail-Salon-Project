@@ -1,0 +1,26 @@
+a 
+{ 
+    font-family: 'Montserrat' ;
+}
+h1, h2, h3, h4, h5, h6 
+{ 
+    font-family: 'Montserrat' ;
+}
+p 
+{ 
+    font-family: 'Montserrat' ;
+}
+.btn 
+{   
+    font-size: 20px;
+    padding: 20px  40px  ;
+    display: flex ;
+    align-items: center ;
+    gap: 5px ;
+    justify-content: center;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 20px ;
+    white-space: nowrap;
+}
